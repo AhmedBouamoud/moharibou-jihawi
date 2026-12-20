@@ -1,4 +1,4 @@
-const CACHE='moharibou-jihawi-v4';
+const CACHE='moharibou-jihawi-v5';
 const ASSETS=['./','./index.html'];
 self.addEventListener('install',e=>{
   self.skipWaiting();
